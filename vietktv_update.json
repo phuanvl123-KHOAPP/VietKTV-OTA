@@ -1,8 +1,8 @@
 {
-  "versionCode": 609,
-  "versionName": "0.6.9",
-  "apkUrl": "https://github.com/phuanvl123-KHOAPP/VietKTV-OTA/releases/download/v0.6.9/VietKTV_0.6.9_mod.apk",
-  "sha256": "be31a63be44b35dbb45c05103c237862e437437490208eff2a7f014fc7a7b3f5",
+  "versionCode": 610,
+  "versionName": "0.6.10",
+  "apkUrl": "https://github.com/phuanvl123-KHOAPP/VietKTV-OTA/releases/download/v0.6.10/VietKTV_0.6.10_mod.apk",
+  "sha256": "9551f63c7ddabc10f43bb22d43ffc5184dfccd3b8962385a67509b815f2d9d0f",
   "isMandatory": false,
-  "changelog": "Ban 0.6.9: fix ANR khi copy APK OTA (chuyen sang luong nen, bo fsync) de tu mo installer Android 6/7. Giu nguyen moi tinh nang 0.6.7."
+  "changelog": "Ban test 0.6.10: xac minh tu mo installer khong ANR sau fix cua 0.6.9."
 }
