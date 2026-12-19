@@ -1,8 +1,8 @@
 {
-  "versionCode": 607,
-  "versionName": "0.6.7",
-  "apkUrl": "https://github.com/phuanvl123-KHOAPP/VietKTV-OTA/releases/download/v0.6.7/VietKTV_0.6.7_mod.apk",
-  "sha256": "b638d8c02f331f3b43ed9ea29b84f24b983389def04ca26c09f28f6582bca0ea",
+  "versionCode": 608,
+  "versionName": "0.6.8",
+  "apkUrl": "https://github.com/phuanvl123-KHOAPP/VietKTV-OTA/releases/download/v0.6.8/VietKTV_0.6.8_mod.apk",
+  "sha256": "f412d3f85e33082c56d1f9932889cd41f3100d9a73fe6c7472dafea2b1812ace",
   "isMandatory": false,
-  "changelog": "Ban 0.6.7: fix OTA khong tai lai 173MB (dung file da xac minh SHA256) va mo installer bang file:// tren Android 6/7. Giu nguyen ban lite nhe + kich hoat tu xa + khong tu khoi chay khi bat may."
+  "changelog": "Ban test OTA 0.6.8: kiem tra tu tai ve + tu mo installer file:// tren Android 6/7 (fix cua 0.6.7). Giu nguyen moi tinh nang 0.6.7."
 }
