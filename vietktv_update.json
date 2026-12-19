@@ -1,8 +1,8 @@
 {
-  "versionCode": 604,
-  "versionName": "0.6.4-test",
-  "apkUrl": "https://github.com/phuanvl123-KHOAPP/VietKTV-OTA/releases/download/v0.6.3/VietKTV_0.6.3_mod.apk",
-  "sha256": "bc763b9bacdc1b8f6392e999605642539b35198eca92f742fbe323e79d0db85c",
+  "versionCode": 605,
+  "versionName": "0.6.5-test",
+  "apkUrl": "https://github.com/phuanvl123-KHOAPP/VietKTV-OTA/releases/download/v0.6.4/VietKTV_0.6.4_mod.apk",
+  "sha256": "3c61a3809dbb37726000fd1d114452b496f701179acc2a49b317b2c1407cb5c4",
   "isMandatory": false,
-  "changelog": "Bản thử nghiệm OTA: kiểm tra hiển thị, tải, xác minh SHA256 và mở trình cài đặt."
+  "changelog": "Bản thử nghiệm OTA: hiển thị thông báo, tải, kiểm tra SHA256 và mở trình cài đặt."
 }
