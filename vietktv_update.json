@@ -1,8 +1,8 @@
 {
-  "versionCode": 603,
-  "versionName": "0.6.3",
-  "apkUrl": "https://github.com/phuanvl123-KHOAPP/VietKTV-OTA/releases/download/v0.6.3/VietKTV_0.6.3_mod.apk",
-  "sha256": "bc763b9bacdc1b8f6392e999605642539b35198eca92f742fbe323e79d0db85c",
+  "versionCode": 605,
+  "versionName": "0.6.5",
+  "apkUrl": "https://github.com/phuanvl123-KHOAPP/VietKTV-OTA/releases/download/v0.6.5/VietKTV_0.6.5_mod.apk",
+  "sha256": "7e2934d107798700c7ee78addaff2904cff937c9f8c3b69fa090efe4ac472904",
   "isMandatory": false,
-  "changelog": "Bản 0.6.3: kích hoạt từ xa (mã 8 ký tự) + tự cập nhật qua GitHub. Giữ nguyên bản lite nhẹ cho box yếu."
+  "changelog": "Ban 0.6.5: tat tu khoi chay app khi mo thiet bi (khong tu vao app khi khoi dong box). Giu nguyen ban lite nhe + kich hoat tu xa + tu cap nhat GitHub."
 }
