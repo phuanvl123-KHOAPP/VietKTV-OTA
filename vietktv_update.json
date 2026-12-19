@@ -1,8 +1,8 @@
 {
-  "versionCode": 602,
-  "versionName": "0.6.2",
+  "versionCode": 603,
+  "versionName": "0.6.3-test",
   "apkUrl": "https://github.com/phuanvl123-KHOAPP/VietKTV-OTA/releases/download/v0.6.2/VietKTV_0.6.2_mod.apk",
   "sha256": "19f51b76a2d8bad31a88eef0392c1787d3cafb9ce662eb126d897ed9dd0c5021",
   "isMandatory": false,
-  "changelog": "Ban 0.6.2: them kich hoat tu xa (ma 8 ky tu) va tu cap nhat qua GitHub. Giu nguyen ban lite nhe cho box yeu."
+  "changelog": "Ban thu nghiem OTA (chi de kiem tra luong tai va cap nhat)."
 }
