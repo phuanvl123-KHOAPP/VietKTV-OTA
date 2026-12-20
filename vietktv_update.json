@@ -1,8 +1,8 @@
 {
-  "versionCode": 614,
-  "versionName": "0.6.14",
-  "apkUrl": "https://github.com/phuanvl123-KHOAPP/VietKTV-OTA/releases/download/v0.6.14/VietKTV_0.6.14_mod.apk",
-  "sha256": "66a2a55a3c5353ae55adad4937c974b434e0a495745f82b1403eb88419f2fd92",
+  "versionCode": 615,
+  "versionName": "0.6.15",
+  "apkUrl": "https://github.com/phuanvl123-KHOAPP/VietKTV-OTA/releases/download/v0.6.15/VietKTV_0.6.15_mod.apk",
+  "sha256": "ce0932d49332c1370742482e72d8abf0e494ba9a3a7d6930cc56a5bf6b985855",
   "isMandatory": false,
-  "changelog": "0.6.14: doi co che cai OTA theo MKPlayer - tai APK ra external Download, provider tra cursor _display_name/_size, content:// thang tren Android 7, file:// tren Android 6. Giu OTA 60s/6h va license fail-open."
+  "changelog": "0.6.15: ban test OTA tu 0.6.14, giu nguyen co che cai MKPlayer (external Download + FileProvider cursor, content:// Android 7, file:// Android 6). Giu OTA 60s/6h va license fail-open."
 }
