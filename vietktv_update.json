@@ -1,8 +1,8 @@
 {
-  "versionCode": 611,
-  "versionName": "0.6.11",
-  "apkUrl": "https://github.com/phuanvl123-KHOAPP/VietKTV-OTA/releases/download/v0.6.11/VietKTV_0.6.11_mod.apk",
-  "sha256": "3b07eab7f0ed727efc9f3ff089a73d1cea4cea972ac8cb054dcd3d2d6f0ace0d",
+  "versionCode": 612,
+  "versionName": "0.6.12",
+  "apkUrl": "https://github.com/phuanvl123-KHOAPP/VietKTV-OTA/releases/download/v0.6.12/VietKTV_0.6.12_mod.apk",
+  "sha256": "f6095167e2ef5d41353a782a71438476c74cb1d15da16a9edfa7b0c8a1905fe1",
   "isMandatory": false,
-  "changelog": "0.6.11: OTA check sau 60s roi 6h; license periodic 6h timeout 30p + fail-open (khong khoa app khi mat mang); OTA dung content:// tu Android 7."
+  "changelog": "Ban test OTA 0.6.12: chi tang version, giu nguyen moi fix cua 0.6.11."
 }
