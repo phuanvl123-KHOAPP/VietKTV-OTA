@@ -1,8 +1,8 @@
 {
-  "versionCode": 615,
-  "versionName": "0.6.15",
-  "apkUrl": "https://github.com/phuanvl123-KHOAPP/VietKTV-OTA/releases/download/v0.6.15/VietKTV_0.6.15_mod.apk",
-  "sha256": "ce0932d49332c1370742482e72d8abf0e494ba9a3a7d6930cc56a5bf6b985855",
+  "versionCode": 630,
+  "versionName": "0.6.30",
+  "apkUrl": "https://github.com/phuanvl123-KHOAPP/VietKTV-OTA/releases/download/v0.6.30/VietKTV_0.6.30_mod.apk",
+  "sha256": "bfdda92114fef52c92284f1f4462106c736b2b7a3d31c638dc9e23ff00470d51",
   "isMandatory": false,
-  "changelog": "0.6.15: ban test OTA tu 0.6.14, giu nguyen co che cai MKPlayer (external Download + FileProvider cursor, content:// Android 7, file:// Android 6). Giu OTA 60s/6h va license fail-open."
+  "changelog": "0.6.30 (nen 0.6.6): co ban hang moi nhat + unlock + lite, SoundCloud/MixCloud chay bang YouTube, mac dinh video HD 720p va MixCloud OFF khi cai moi, giu OTA Android 6/7/10 va license fail-open."
 }
